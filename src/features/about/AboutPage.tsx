@@ -319,11 +319,13 @@ export function AboutPage() {
                 src="/motorbike_showcase_mobile.jpg"
                 alt="Two sport motorcycles parked on a street at night"
                 fill
+                preload={true}
                 sizes="100vw"
                 className="object-cover md:hidden"
               />
               <Image
                 src="/motorbike_showcase.jpg"
+                preload={true}
                 alt="Two sport motorcycles parked on a street at night"
                 fill
                 sizes="100vw"
