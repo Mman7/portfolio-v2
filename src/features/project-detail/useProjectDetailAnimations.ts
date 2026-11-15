@@ -70,6 +70,7 @@ export function useProjectDetailAnimations(
       media.add(
         {
           mobile: "(max-width: 899px)",
+          desktop: "(min-width: 900px)",
         },
         (context) => {
           const { mobile } = context.conditions as Record<string, boolean>;
