@@ -97,10 +97,10 @@ export function HomePage() {
         className={`relative flex h-svh min-h-150 flex-col justify-end overflow-hidden pb-18 ${pad}`}
       >
         <div data-hero-clip className="absolute inset-0 overflow-hidden">
-          <div data-hero-bg className="absolute inset-[-4%]">
+          <div data-hero-bg className="absolute inset-0">
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_70%_90%,rgb(70_100_170/40%),transparent_70%)]" />
             <video
-              className="absolute inset-0 h-full w-full object-cover md:object-contain"
+              className="absolute inset-0 h-full w-full object-cover"
               autoPlay
               muted
               loop

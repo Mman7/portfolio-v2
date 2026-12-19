@@ -26,7 +26,10 @@ export function useHomeAnimations(scope: RefObject<HTMLElement | null>) {
           fine: "(hover: hover) and (pointer: fine)",
         },
         (context) => {
-          const { mobile, fine } = context.conditions as Record<string, boolean>;
+          const { mobile, fine } = context.conditions as Record<
+            string,
+            boolean
+          >;
 
           const k = mobile ? 0.5 : 1;
           const q = (selector: string, from: ParentNode = root) =>
@@ -103,12 +106,6 @@ export function useHomeAnimations(scope: RefObject<HTMLElement | null>) {
               defaults: { ease: "none" },
               scrollTrigger: tz(hero, "top top", "bottom top"),
             })
-            .to(q("[data-hero-bg]"), { scale: 1.25 }, 0)
-            .to(
-              q("[data-hero-clip]"),
-              { clipPath: "inset(12% 6% 0% 6% round 18px)" },
-              0,
-            )
             .to(q("[data-hero-copy]"), { yPercent: -25, opacity: 0 }, 0)
             .to(q("[data-hero-scroll]"), { y: 40, opacity: 0 }, 0);
 
