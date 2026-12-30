@@ -128,7 +128,16 @@ export const projects: Project[] = [
   },
   {
     name: "JKLM Clone",
-    description: "Web game",
+    description: "Real-time multiplayer word game",
+    summary:
+      "A browser-based multiplayer trivia game where players join a room, play timed rounds, and compete for points. Ably syncs room activity, Redis stores rooms and scores, and answers are validated on the server.",
+    stack: ["Next.js", "Ably", "Redis", "Netlify Edge"],
+    highlights: [
+      "Room-based multiplayer gameplay",
+      "Live player presence and game event syncing",
+      "Timed rounds with server-validated answers",
+      "Shared room state and scoring with Redis",
+    ],
     status: "Built",
     img: "/project_showcase/img/jklm_showcase.jpg",
     video: "https://assets.ericman.dev/jklm_showcase_vid.mp4",

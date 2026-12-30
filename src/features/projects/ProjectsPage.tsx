@@ -43,8 +43,62 @@ export function ProjectsPage() {
       >
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[radial-gradient(ellipse_70%_80%_at_70%_100%,rgb(70_100_170/28%),transparent_70%)]"
+          className="pointer-events-none absolute inset-0 bg-black"
         />
+
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 1440 720"
+          preserveAspectRatio="xMidYMid slice"
+          className="pointer-events-none absolute inset-0 h-full w-full"
+          fill="none"
+        >
+          <defs>
+            <linearGradient
+              id="projects-hero-wave"
+              x1="0%"
+              y1="0%"
+              x2="100%"
+              y2="0%"
+            >
+              <stop
+                offset="0%"
+                stopColor="rgb(255 255 255)"
+                stopOpacity="0.02"
+              />
+              <stop
+                offset="40%"
+                stopColor="rgb(255 255 255)"
+                stopOpacity="0.08"
+              />
+              <stop
+                offset="75%"
+                stopColor="rgb(255 255 255)"
+                stopOpacity="0.22"
+              />
+              <stop
+                offset="100%"
+                stopColor="rgb(255 255 255)"
+                stopOpacity="0.34"
+              />
+            </linearGradient>
+          </defs>
+          {Array.from({ length: 18 }, (_, i) => {
+            const offset = i * 44;
+            const yStart = 60 + offset * 0.9;
+            const c1y = -140 + offset * 0.85;
+            const c2y = 220 + offset * 0.92;
+            const yEnd = -140 + offset * 0.84;
+            return (
+              <path
+                key={i}
+                d={`M -80 ${yStart} C 380 ${c1y}, 860 ${c2y}, 1520 ${yEnd}`}
+                stroke="url(#projects-hero-wave)"
+                strokeWidth="1"
+              />
+            );
+          })}
+        </svg>
 
         <div data-hero-copy className="relative flex flex-col gap-9">
           <h1 className="font-display text-[clamp(32px,7vw,112px)] leading-[.98] font-bold tracking-[-.04em] uppercase">
@@ -80,7 +134,7 @@ export function ProjectsPage() {
         id="showcase"
         data-showcase
         aria-label="Selected projects"
-        className="relative border-t border-line motion-reduce:h-auto!"
+        className="relative  border-line motion-reduce:h-auto!"
         style={{ height: `${projects.length * 160}svh` }}
       >
         <div
@@ -198,7 +252,7 @@ export function ProjectsPage() {
                   <div
                     key={project.name}
                     data-sc-frame
-                    className={`absolute inset-0 overflow-hidden border border-[#222] bg-surface motion-reduce:relative motion-reduce:aspect-16/10 ${index ? "[clip-path:inset(100%_0%_0%_0%)] motion-reduce:[clip-path:none]" : ""}`}
+                    className={`absolute inset-0 overflow-hidden bg-surface motion-reduce:relative motion-reduce:aspect-16/10 ${index ? "[clip-path:inset(100%_0%_0%_0%)] motion-reduce:[clip-path:none]" : ""}`}
                   >
                     <div
                       data-sc-art

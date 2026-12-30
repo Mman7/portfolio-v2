@@ -487,7 +487,7 @@ const details: Record<string, Partial<ProjectDetail>> = {
     },
     gallery: [
       {
-        src: "/project_showcase/img/jklm_showcase.jpg",
+        src: "/project_showcase/img/jklm_showcase.png",
         alt: "JKLM Clone gameplay",
         caption: "JKLM Clone",
       },
